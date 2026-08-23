@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose one bounded improvement that preserves the claim boundary
+title: "feature: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Household problem
+      description: Describe the concrete loading task that cannot be represented today.
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Minimal example
+      description: Show the smallest desired Scenario/input and observable output.
+    validations:
+      required: true
+  - type: textarea
+    id: boundary
+    attributes:
+      label: Scope and tradeoff
+      description: Explain why this does not require wash simulation, certification, cloud access, or hidden heuristics.
+    validations:
+      required: true

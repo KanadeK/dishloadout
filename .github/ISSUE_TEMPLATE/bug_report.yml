@@ -1,0 +1,57 @@
+name: Bug report
+description: Report reproducible incorrect behavior or a failed documented command
+title: "bug: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Remove private rack data and secrets. For security issues, follow
+        SECURITY.md instead of filing publicly.
+  - type: input
+    id: version
+    attributes:
+      label: DishLoadout version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: operating-system
+    attributes:
+      label: Operating system
+      options:
+        - Windows
+        - Linux
+        - macOS
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: command
+    attributes:
+      label: Exact command and exit code
+      render: console
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Minimal Scenario or Plan
+      description: Attach or paste the smallest non-sensitive JSON that reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true
+  - type: checkboxes
+    id: gate
+    attributes:
+      label: Checks
+      options:
+        - label: I reproduced this with the latest release.
+          required: true
+        - label: I reviewed docs/repair.md.
+          required: true
