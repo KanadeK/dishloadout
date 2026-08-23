@@ -50,6 +50,7 @@ def test_svg_and_html_escape_user_text_and_contain_no_script() -> None:
     assert "&lt;Dish &amp; &quot;Load&quot;&gt;" in svg
     assert "&lt;Dish &amp; &quot;Load&quot;&gt;" in html
     assert "<Dish" not in svg
+    assert 'transform="rotate(-90' in svg
     assert "<script" not in html.lower()
     assert "javascript:" not in html.lower()
 

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 540 1195">
+  <title>Family dinner rack plan</title>
+  <desc>Deterministic top view; verify against the declared rack profile and owner manual.</desc>
+  <style>
+    .rack { fill: #111827; stroke: #64748b; stroke-width: 2; }
+    .keepout { fill: #7f1d1d; stroke: #f87171; stroke-width: 1.5; }
+    .anchor { fill: #94a3b8; }
+    .load { fill-opacity: .72; stroke: #f8fafc; stroke-width: 1.5; }
+    .title { fill: #f8fafc; font: 700 18px system-ui, sans-serif; }
+    .label { fill: #f8fafc; font: 12px ui-monospace, monospace; }
+    .small { fill: #cbd5e1; font: 10px ui-monospace, monospace; }
+  </style>
+  <rect width="100%" height="100%" fill="#020617"/>
+  <text class="title" x="20" y="28">Family dinner</text>
+  <text class="title" x="20" y="72">lower rack</text>
+  <rect class="rack" x="20" y="80" width="500" height="500" rx="8"/>
+  <rect class="keepout" x="240" y="410" width="60" height="60"/>
+  <text class="small" x="243" y="423">keepout: spray-tower</text>
+  <circle class="anchor" cx="75" cy="250" r="2.5"/>
+  <circle class="anchor" cx="130" cy="250" r="2.5"/>
+  <circle class="anchor" cx="185" cy="250" r="2.5"/>
+  <circle class="anchor" cx="240" cy="250" r="2.5"/>
+  <circle class="anchor" cx="300" cy="250" r="2.5"/>
+  <circle class="anchor" cx="355" cy="250" r="2.5"/>
+  <circle class="anchor" cx="410" cy="250" r="2.5"/>
+  <circle class="anchor" cx="465" cy="250" r="2.5"/>
+  <rect class="load" fill="#34d399" x="66" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="79" y="364" transform="rotate(-90 79 364)">dinner-plate-01</text>
+  <rect class="load" fill="#34d399" x="121" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="134" y="364" transform="rotate(-90 134 364)">dinner-plate-02</text>
+  <rect class="load" fill="#34d399" x="176" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="189" y="364" transform="rotate(-90 189 364)">dinner-plate-03</text>
+  <rect class="load" fill="#34d399" x="231" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="244" y="364" transform="rotate(-90 244 364)">dinner-plate-04</text>
+  <rect class="load" fill="#34d399" x="291" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="304" y="364" transform="rotate(-90 304 364)">dinner-plate-05</text>
+  <rect class="load" fill="#34d399" x="346" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="359" y="364" transform="rotate(-90 359 364)">dinner-plate-06</text>
+  <rect class="load" fill="#34d399" x="401" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="414" y="364" transform="rotate(-90 414 364)">dinner-plate-07</text>
+  <rect class="load" fill="#34d399" x="456" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="469" y="364" transform="rotate(-90 469 364)">dinner-plate-08</text>
+  <text class="title" x="20" y="642">upper rack</text>
+  <rect class="rack" x="20" y="650" width="500" height="500" rx="8"/>
+  <circle class="anchor" cx="85" cy="740" r="2.5"/>
+  <circle class="anchor" cx="205" cy="740" r="2.5"/>
+  <circle class="anchor" cx="335" cy="740" r="2.5"/>
+  <circle class="anchor" cx="455" cy="740" r="2.5"/>
+  <circle class="anchor" cx="110" cy="980" r="2.5"/>
+  <circle class="anchor" cx="270" cy="980" r="2.5"/>
+  <circle class="anchor" cx="430" cy="980" r="2.5"/>
+  <rect class="load" fill="#fbbf24" x="40" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="44" y="935">cereal-bowl-01</text>
+  <rect class="load" fill="#fbbf24" x="200" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="204" y="935">cereal-bowl-02</text>
+  <rect class="load" fill="#fbbf24" x="360" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="364" y="935">cereal-bowl-03</text>
+  <rect class="load" fill="#60a5fa" x="40" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="44" y="710">coffee-mug-01</text>
+  <rect class="load" fill="#60a5fa" x="160" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="164" y="710">coffee-mug-02</text>
+  <rect class="load" fill="#60a5fa" x="290" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="294" y="710">coffee-mug-03</text>
+  <rect class="load" fill="#60a5fa" x="410" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="414" y="710">coffee-mug-04</text>
+</svg>

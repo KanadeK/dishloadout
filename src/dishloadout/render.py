@@ -166,11 +166,22 @@ def render_svg(scenario: Scenario, document: PlanDocument) -> str:
                 f'width="{_number(bounds.width_mm)}" '
                 f'height="{_number(bounds.depth_mm)}" rx="3"/>'
             )
-            lines.append(
-                f'  <text class="label" x="{_number(rack_x + bounds.x_mm + 4)}" '
-                f'y="{_number(rack_y + bounds.y_mm + 15)}">'
-                f"{escape(assignment.item_id, quote=True)}</text>"
-            )
+            if bounds.width_mm < 80 <= bounds.depth_mm:
+                label_x = rack_x + bounds.x_mm + bounds.width_mm / 2 + 4
+                label_y = rack_y + bounds.y_mm + bounds.depth_mm - 6
+                lines.append(
+                    f'  <text class="label" x="{_number(label_x)}" '
+                    f'y="{_number(label_y)}" '
+                    f'transform="rotate(-90 {_number(label_x)} {_number(label_y)})">'
+                    f"{escape(assignment.item_id, quote=True)}</text>"
+                )
+            else:
+                lines.append(
+                    f'  <text class="label" '
+                    f'x="{_number(rack_x + bounds.x_mm + 4)}" '
+                    f'y="{_number(rack_y + bounds.y_mm + 15)}">'
+                    f"{escape(assignment.item_id, quote=True)}</text>"
+                )
         y_offset += rack.depth_mm + 70
     lines.append("</svg>")
     return "\n".join(lines) + "\n"

@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "scenario_name": "Family dinner",
+  "status": "full",
+  "optimal": true,
+  "objective": {
+    "loaded_priority": 115,
+    "loaded_count": 15,
+    "preference_cost": 0
+  },
+  "search": {
+    "max_nodes": 1000000,
+    "nodes_visited": 4156,
+    "branches_pruned": 2010
+  },
+  "assignments": [
+    {
+      "item_id": "cereal-bowl-01",
+      "rack_id": "upper",
+      "position_id": "upper-b01",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 20.0,
+        "y_mm": 270.0,
+        "width_mm": 140.0,
+        "depth_mm": 120.0
+      }
+    },
+    {
+      "item_id": "cereal-bowl-02",
+      "rack_id": "upper",
+      "position_id": "upper-b02",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 180.0,
+        "y_mm": 270.0,
+        "width_mm": 140.0,
+        "depth_mm": 120.0
+      }
+    },
+    {
+      "item_id": "cereal-bowl-03",
+      "rack_id": "upper",
+      "position_id": "upper-b03",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 340.0,
+        "y_mm": 270.0,
+        "width_mm": 140.0,
+        "depth_mm": 120.0
+      }
+    },
+    {
+      "item_id": "coffee-mug-01",
+      "rack_id": "upper",
+      "position_id": "upper-m01",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 20.0,
+        "y_mm": 45.0,
+        "width_mm": 90.0,
+        "depth_mm": 90.0
+      }
+    },
+    {
+      "item_id": "coffee-mug-02",
+      "rack_id": "upper",
+      "position_id": "upper-m02",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 140.0,
+        "y_mm": 45.0,
+        "width_mm": 90.0,
+        "depth_mm": 90.0
+      }
+    },
+    {
+      "item_id": "coffee-mug-03",
+      "rack_id": "upper",
+      "position_id": "upper-m03",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 270.0,
+        "y_mm": 45.0,
+        "width_mm": 90.0,
+        "depth_mm": 90.0
+      }
+    },
+    {
+      "item_id": "coffee-mug-04",
+      "rack_id": "upper",
+      "position_id": "upper-m04",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 390.0,
+        "y_mm": 45.0,
+        "width_mm": 90.0,
+        "depth_mm": 90.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-01",
+      "rack_id": "lower",
+      "position_id": "lower-p01",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 46.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-02",
+      "rack_id": "lower",
+      "position_id": "lower-p02",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 101.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-03",
+      "rack_id": "lower",
+      "position_id": "lower-p03",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 156.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-04",
+      "rack_id": "lower",
+      "position_id": "lower-p04",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 211.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-05",
+      "rack_id": "lower",
+      "position_id": "lower-p05",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 271.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-06",
+      "rack_id": "lower",
+      "position_id": "lower-p06",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 326.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-07",
+      "rack_id": "lower",
+      "position_id": "lower-p07",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 381.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    },
+    {
+      "item_id": "dinner-plate-08",
+      "rack_id": "lower",
+      "position_id": "lower-p08",
+      "orientation_deg": 0,
+      "bounds_mm": {
+        "x_mm": 436.0,
+        "y_mm": 50.0,
+        "width_mm": 18.0,
+        "depth_mm": 240.0
+      }
+    }
+  ],
+  "unassigned": [],
+  "artifacts": {
+    "json": "plan.json",
+    "svg": "plan.svg",
+    "html": "index.html"
+  }
+}

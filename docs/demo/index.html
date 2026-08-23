@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Family dinner · DishLoadout</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+    }
+    body { margin: 0; background: #020617; color: #e2e8f0; }
+    main {
+      width: min(1100px, calc(100% - 32px));
+      margin: 0 auto;
+      padding: 32px 0 64px;
+    }
+    h1, h2 { color: #f8fafc; }
+    .summary { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0; }
+    .pill {
+      padding: 8px 12px;
+      border: 1px solid #334155;
+      border-radius: 999px;
+      background: #0f172a;
+    }
+    .notice {
+      padding: 14px 16px;
+      border-left: 4px solid #fbbf24;
+      background: #1e293b;
+    }
+    .visual {
+      overflow-x: auto;
+      margin: 24px 0;
+      border: 1px solid #334155;
+      border-radius: 12px;
+    }
+    .visual svg { display: block; min-width: 540px; width: 100%; height: auto; }
+    table { width: 100%; border-collapse: collapse; margin: 12px 0 28px; }
+    th, td { padding: 9px 10px; border-bottom: 1px solid #334155; text-align: left; }
+    code { font-family: ui-monospace, monospace; }
+  </style>
+</head>
+<body>
+<main>
+  <p>DishLoadout · deterministic offline rack planning</p>
+  <h1>Family dinner</h1>
+  <div class="summary">
+    <span class="pill">status: <strong>full</strong></span>
+    <span class="pill">optimal: <strong>true</strong></span>
+    <span class="pill">loaded: <strong>15</strong></span>
+    <span class="pill">priority: <strong>115</strong></span>
+    <span class="pill">nodes: <strong>4156</strong></span>
+  </div>
+  <p class="notice">
+    This plan is exact only for the declared discrete profile. It is not a
+    cleaning, breakage, hygiene, or manufacturer-safety certification. The
+    appliance and item manuals win.
+  </p>
+  <div class="visual"><svg xmlns="http://www.w3.org/2000/svg" role="img" viewBox="0 0 540 1195">
+  <title>Family dinner rack plan</title>
+  <desc>Deterministic top view; verify against the declared rack profile and owner manual.</desc>
+  <style>
+    .rack { fill: #111827; stroke: #64748b; stroke-width: 2; }
+    .keepout { fill: #7f1d1d; stroke: #f87171; stroke-width: 1.5; }
+    .anchor { fill: #94a3b8; }
+    .load { fill-opacity: .72; stroke: #f8fafc; stroke-width: 1.5; }
+    .title { fill: #f8fafc; font: 700 18px system-ui, sans-serif; }
+    .label { fill: #f8fafc; font: 12px ui-monospace, monospace; }
+    .small { fill: #cbd5e1; font: 10px ui-monospace, monospace; }
+  </style>
+  <rect width="100%" height="100%" fill="#020617"/>
+  <text class="title" x="20" y="28">Family dinner</text>
+  <text class="title" x="20" y="72">lower rack</text>
+  <rect class="rack" x="20" y="80" width="500" height="500" rx="8"/>
+  <rect class="keepout" x="240" y="410" width="60" height="60"/>
+  <text class="small" x="243" y="423">keepout: spray-tower</text>
+  <circle class="anchor" cx="75" cy="250" r="2.5"/>
+  <circle class="anchor" cx="130" cy="250" r="2.5"/>
+  <circle class="anchor" cx="185" cy="250" r="2.5"/>
+  <circle class="anchor" cx="240" cy="250" r="2.5"/>
+  <circle class="anchor" cx="300" cy="250" r="2.5"/>
+  <circle class="anchor" cx="355" cy="250" r="2.5"/>
+  <circle class="anchor" cx="410" cy="250" r="2.5"/>
+  <circle class="anchor" cx="465" cy="250" r="2.5"/>
+  <rect class="load" fill="#34d399" x="66" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="79" y="364" transform="rotate(-90 79 364)">dinner-plate-01</text>
+  <rect class="load" fill="#34d399" x="121" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="134" y="364" transform="rotate(-90 134 364)">dinner-plate-02</text>
+  <rect class="load" fill="#34d399" x="176" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="189" y="364" transform="rotate(-90 189 364)">dinner-plate-03</text>
+  <rect class="load" fill="#34d399" x="231" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="244" y="364" transform="rotate(-90 244 364)">dinner-plate-04</text>
+  <rect class="load" fill="#34d399" x="291" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="304" y="364" transform="rotate(-90 304 364)">dinner-plate-05</text>
+  <rect class="load" fill="#34d399" x="346" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="359" y="364" transform="rotate(-90 359 364)">dinner-plate-06</text>
+  <rect class="load" fill="#34d399" x="401" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="414" y="364" transform="rotate(-90 414 364)">dinner-plate-07</text>
+  <rect class="load" fill="#34d399" x="456" y="130" width="18" height="240" rx="3"/>
+  <text class="label" x="469" y="364" transform="rotate(-90 469 364)">dinner-plate-08</text>
+  <text class="title" x="20" y="642">upper rack</text>
+  <rect class="rack" x="20" y="650" width="500" height="500" rx="8"/>
+  <circle class="anchor" cx="85" cy="740" r="2.5"/>
+  <circle class="anchor" cx="205" cy="740" r="2.5"/>
+  <circle class="anchor" cx="335" cy="740" r="2.5"/>
+  <circle class="anchor" cx="455" cy="740" r="2.5"/>
+  <circle class="anchor" cx="110" cy="980" r="2.5"/>
+  <circle class="anchor" cx="270" cy="980" r="2.5"/>
+  <circle class="anchor" cx="430" cy="980" r="2.5"/>
+  <rect class="load" fill="#fbbf24" x="40" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="44" y="935">cereal-bowl-01</text>
+  <rect class="load" fill="#fbbf24" x="200" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="204" y="935">cereal-bowl-02</text>
+  <rect class="load" fill="#fbbf24" x="360" y="920" width="140" height="120" rx="3"/>
+  <text class="label" x="364" y="935">cereal-bowl-03</text>
+  <rect class="load" fill="#60a5fa" x="40" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="44" y="710">coffee-mug-01</text>
+  <rect class="load" fill="#60a5fa" x="160" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="164" y="710">coffee-mug-02</text>
+  <rect class="load" fill="#60a5fa" x="290" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="294" y="710">coffee-mug-03</text>
+  <rect class="load" fill="#60a5fa" x="410" y="695" width="90" height="90" rx="3"/>
+  <text class="label" x="414" y="710">coffee-mug-04</text>
+</svg>
+</div>
+  <h2>Assignments</h2>
+  <table><thead><tr>
+    <th>Item</th><th>Rack</th><th>Position</th><th>Orientation</th>
+  </tr></thead><tbody>
+  <tr><td>cereal-bowl-01</td><td>upper</td><td>upper-b01</td><td>0°</td></tr>
+<tr><td>cereal-bowl-02</td><td>upper</td><td>upper-b02</td><td>0°</td></tr>
+<tr><td>cereal-bowl-03</td><td>upper</td><td>upper-b03</td><td>0°</td></tr>
+<tr><td>coffee-mug-01</td><td>upper</td><td>upper-m01</td><td>0°</td></tr>
+<tr><td>coffee-mug-02</td><td>upper</td><td>upper-m02</td><td>0°</td></tr>
+<tr><td>coffee-mug-03</td><td>upper</td><td>upper-m03</td><td>0°</td></tr>
+<tr><td>coffee-mug-04</td><td>upper</td><td>upper-m04</td><td>0°</td></tr>
+<tr><td>dinner-plate-01</td><td>lower</td><td>lower-p01</td><td>0°</td></tr>
+<tr><td>dinner-plate-02</td><td>lower</td><td>lower-p02</td><td>0°</td></tr>
+<tr><td>dinner-plate-03</td><td>lower</td><td>lower-p03</td><td>0°</td></tr>
+<tr><td>dinner-plate-04</td><td>lower</td><td>lower-p04</td><td>0°</td></tr>
+<tr><td>dinner-plate-05</td><td>lower</td><td>lower-p05</td><td>0°</td></tr>
+<tr><td>dinner-plate-06</td><td>lower</td><td>lower-p06</td><td>0°</td></tr>
+<tr><td>dinner-plate-07</td><td>lower</td><td>lower-p07</td><td>0°</td></tr>
+<tr><td>dinner-plate-08</td><td>lower</td><td>lower-p08</td><td>0°</td></tr>
+  </tbody></table>
+  <h2>Unassigned</h2>
+  <table><thead><tr><th>Item</th><th>Reason</th></tr></thead><tbody>
+  <tr><td colspan="2">Every declared item was placed.</td></tr>
+  </tbody></table>
+  <p>
+    Machine-readable receipt: <code>plan.json</code>. Verify it with the
+    original scenario before loading.
+  </p>
+</main>
+</body>
+</html>
