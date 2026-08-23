@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "name": "Overloaded party",
+  "search": {
+    "max_nodes": 100000
+  },
+  "racks": [
+    {
+      "id": "lower",
+      "width_mm": 320,
+      "depth_mm": 320,
+      "max_height_mm": 300,
+      "keepouts": [],
+      "positions": [
+        {"id": "plate-01", "x_mm": 45, "y_mm": 160, "orientations_deg": [0], "accepts": ["plate"], "tags": ["lower-rack", "faces-spray"], "max_height_mm": 290, "preference": 0},
+        {"id": "plate-02", "x_mm": 120, "y_mm": 160, "orientations_deg": [0], "accepts": ["plate"], "tags": ["lower-rack", "faces-spray"], "max_height_mm": 290, "preference": 0},
+        {"id": "plate-03", "x_mm": 200, "y_mm": 160, "orientations_deg": [0], "accepts": ["plate"], "tags": ["lower-rack", "faces-spray"], "max_height_mm": 290, "preference": 0},
+        {"id": "plate-04", "x_mm": 275, "y_mm": 160, "orientations_deg": [0], "accepts": ["plate"], "tags": ["lower-rack", "faces-spray"], "max_height_mm": 290, "preference": 0}
+      ]
+    }
+  ],
+  "items": [
+    {"id": "party-plate", "quantity": 6, "kind": "plate", "footprint_width_mm": 24, "footprint_depth_mm": 260, "loaded_height_mm": 270, "priority": 10, "dishwasher_safe": true, "required_tags": ["lower-rack", "faces-spray"], "forbidden_tags": []}
+  ]
+}

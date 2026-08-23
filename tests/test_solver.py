@@ -95,6 +95,27 @@ def test_solver_completes_the_bundled_family_dinner() -> None:
     assert result.nodes_visited < 10_000
 
 
+def test_solver_explains_each_zero_candidate_constraint_class() -> None:
+    no_kind = minimal_scenario()
+    no_kind["items"][0]["kind"] = "mug"
+    bad_tags = minimal_scenario()
+    bad_tags["items"][0]["required_tags"] = ["missing-tag"]
+    too_tall = minimal_scenario()
+    too_tall["items"][0]["loaded_height_mm"] = 290
+    no_fit = minimal_scenario()
+    no_fit["items"][0]["footprint_width_mm"] = 500
+
+    cases = [
+        (no_kind, "NO_ACCEPTING_POSITION"),
+        (bad_tags, "TAG_CONSTRAINT"),
+        (too_tall, "HEIGHT_EXCEEDED"),
+        (no_fit, "NO_GEOMETRIC_FIT"),
+    ]
+    for raw, expected_reason in cases:
+        result = solve(parse_scenario(raw))
+        assert result.unassigned[0].reason == expected_reason
+
+
 def _choice_scenario(*, high_priority: int) -> dict[str, Any]:
     return {
         "schema_version": 1,

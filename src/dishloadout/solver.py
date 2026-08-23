@@ -51,8 +51,6 @@ def solve(scenario: Scenario) -> SolveResult:
         nonlocal best_score
         nonlocal best_signature
 
-        if exhausted:
-            return
         if nodes_visited >= scenario.search.max_nodes:
             exhausted = True
             return
