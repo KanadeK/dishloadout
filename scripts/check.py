@@ -20,23 +20,22 @@ def main() -> None:
     uv = shutil.which("uv")
     if uv is None:
         raise SystemExit("uv is required: https://docs.astral.sh/uv/")
+    uv_run = [uv, "run", "--locked", "--python", sys.executable]
 
     for generated in (CHECK_BUILD, DIST):
         if generated.exists():
             shutil.rmtree(generated)
 
-    run([uv, "lock", "--check"])
-    run([uv, "run", "--locked", "ruff", "format", "--check", "."])
-    run([uv, "run", "--locked", "ruff", "check", "."])
-    run([uv, "run", "--locked", "mypy", "src", "tests", "scripts"])
-    run([uv, "run", "--locked", "pytest", "-q"])
+    run([uv, "lock", "--check", "--python", sys.executable])
+    run([*uv_run, "ruff", "format", "--check", "."])
+    run([*uv_run, "ruff", "check", "."])
+    run([*uv_run, "mypy", "src", "tests", "scripts"])
+    run([*uv_run, "pytest", "-q"])
 
     generated_demo = CHECK_BUILD / "demo"
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "validate",
             "examples/family-dinner.json",
@@ -44,9 +43,7 @@ def main() -> None:
     )
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "plan",
             "examples/family-dinner.json",
@@ -56,9 +53,7 @@ def main() -> None:
     )
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "verify",
             "examples/family-dinner.json",
@@ -70,9 +65,7 @@ def main() -> None:
     partial = CHECK_BUILD / "partial"
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "plan",
             "examples/overloaded-party.json",
@@ -83,9 +76,7 @@ def main() -> None:
     )
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "verify",
             "examples/overloaded-party.json",
@@ -96,9 +87,7 @@ def main() -> None:
     limited = CHECK_BUILD / "limited"
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "plan",
             "examples/search-limit.json",
@@ -109,9 +98,7 @@ def main() -> None:
     )
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "verify",
             "examples/search-limit.json",
@@ -120,9 +107,7 @@ def main() -> None:
     )
     run(
         [
-            uv,
-            "run",
-            "--locked",
+            *uv_run,
             "dishloadout",
             "validate",
             "examples/invalid-duplicate-position.json",
