@@ -142,6 +142,38 @@ class SolveResult:
 
 
 @dataclass(frozen=True, slots=True)
+class PlanAssignment:
+    """One serialized placement without solver-only scoring fields."""
+
+    item_id: str
+    rack_id: str
+    position_id: str
+    orientation_deg: int
+    bounds: Rectangle
+
+
+@dataclass(frozen=True, slots=True)
+class PlanDocument:
+    """Typed Plan v1 content shared by rendering and verification."""
+
+    schema_version: int
+    scenario_name: str
+    status: str
+    optimal: bool
+    loaded_priority: int
+    loaded_count: int
+    preference_cost: int
+    max_nodes: int
+    nodes_visited: int
+    branches_pruned: int
+    assignments: tuple[PlanAssignment, ...]
+    unassigned: tuple[UnassignedItem, ...]
+    artifact_json: str
+    artifact_svg: str
+    artifact_html: str
+
+
+@dataclass(frozen=True, slots=True)
 class Scenario:
     """Validated scenario accepted by candidate generation and search."""
 
