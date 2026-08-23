@@ -81,6 +81,43 @@ class ItemSpec:
 
 
 @dataclass(frozen=True, slots=True)
+class ItemInstance:
+    """One stable item produced by expanding an item declaration."""
+
+    id: str
+    spec_id: str
+    kind: str
+    footprint_width_mm: float
+    footprint_depth_mm: float
+    loaded_height_mm: float
+    priority: int
+    dishwasher_safe: bool
+    required_tags: frozenset[str]
+    forbidden_tags: frozenset[str]
+
+
+@dataclass(frozen=True, slots=True)
+class PlacementCandidate:
+    """One geometrically valid item-to-anchor assignment."""
+
+    item_id: str
+    rack_id: str
+    position_id: str
+    orientation_deg: int
+    bounds: Rectangle
+    priority: int
+    preference: int
+
+
+@dataclass(frozen=True, slots=True)
+class CandidateGroup:
+    """A stable item instance and all of its valid placements."""
+
+    item: ItemInstance
+    placements: tuple[PlacementCandidate, ...]
+
+
+@dataclass(frozen=True, slots=True)
 class Scenario:
     """Validated scenario accepted by candidate generation and search."""
 
