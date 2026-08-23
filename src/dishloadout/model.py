@@ -118,6 +118,30 @@ class CandidateGroup:
 
 
 @dataclass(frozen=True, slots=True)
+class UnassignedItem:
+    """One expanded item omitted from a plan with a stable reason code."""
+
+    item_id: str
+    item_spec_id: str
+    reason: str
+
+
+@dataclass(frozen=True, slots=True)
+class SolveResult:
+    """An exact optimum or an explicitly incomplete search result."""
+
+    status: str
+    optimal: bool
+    loaded_priority: int
+    loaded_count: int
+    preference_cost: int
+    nodes_visited: int
+    branches_pruned: int
+    assignments: tuple[PlacementCandidate, ...]
+    unassigned: tuple[UnassignedItem, ...]
+
+
+@dataclass(frozen=True, slots=True)
 class Scenario:
     """Validated scenario accepted by candidate generation and search."""
 
