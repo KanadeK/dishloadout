@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/dishloadout/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/dishloadout/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB)](https://www.python.org/)
-[![MIT](https://img.shields.io/badge/license-MIT-22c55e)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Exact, explainable dishwasher rack load planning from geometry you declare.**
 
@@ -170,4 +170,4 @@ before opening a pull request or reporting a vulnerability.
 
 ## License
 
-[MIT](LICENSE) © KanadeK.
+[MITNC-1.0](LICENSE) © KanadeK.
